@@ -11,3 +11,13 @@ go run . 3s
 ## Как проверить
 
 Через три секунды появится `Done`.
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/go-timer-board/).
+
+Терминальная утилита, HTTP-порт не требуется.
+
+```sh
+go run . 3s
+```
