@@ -1,5 +1,7 @@
 # Timer Board
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-timer-board)**
+
 Терминальный таймер, который раз в секунду обновляет оставшееся время. Подходит для коротких перерывов и фокус-сессий.
 
 [Открыть демо](https://mainstarkov.github.io/go-timer-board/)
